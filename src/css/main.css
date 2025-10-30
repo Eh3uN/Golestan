@@ -1,0 +1,42 @@
+@import "tailwindcss";
+@font-face {
+  font-family: Iranian-Sans;
+  src: url(../fonts/IranianSans/IranianSans.ttf.ttf);
+}
+@font-face {
+  font-family: Iranian-Sans;
+  src: url(../fonts/IranianSans/IranianSans.woff);
+}
+@font-face {
+  font-family: Iranian-Sans;
+  src: url(../fonts/IranianSans/IranianSans.woff2);
+}
+@font-face {
+  font-family: Iranian-Sans;
+  src: url(../fonts/IranianSans/IranianSans.eot);
+}
+@font-face {
+  font-family: Sans-Bold;
+  src: url(../fonts/IranianSans/IranianSans-Bold.eot);
+}
+@font-face {
+  font-family: Sans-Bold;
+  src: url(../fonts/IranianSans/IranianSans-Bold.woff2);
+}
+@font-face {
+  font-family: Sans-Bold;
+  src: url(../fonts/IranianSans/IranianSans-Bold.woff);
+}
+@font-face {
+  font-family: Sans-bold;
+  src: url(../fonts/IranianSans/IranianSansB.ttf.ttf);
+}
+@font-face {
+  font-family: Sans-Light;
+  src: url(../fonts/IranianSans/iran-SansLight.ttf);
+}
+@theme {
+  --font-iranian-Sans: "Iranian-Sans", sans-serif;
+  --font-iranian-Sans-Bold: "Sans-Bold", sans-serif;
+  --font-iranian-Sans-Light: "Sans-Light", sans-serif;
+}
